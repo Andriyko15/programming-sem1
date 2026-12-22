@@ -46,7 +46,7 @@ int main(void) {
         count++;
     }
 
-    printf("\nZibano elementiv: %zu (mistkist: %zu)\n", count, capacity);
+    printf("\nZibrano elementiv: %zu (mistkist: %zu)\n", count, capacity);
     if (count > 0) {
         printf("Nakopycheni dani: ");
         for (size_t i = 0; i < count; i++) {
